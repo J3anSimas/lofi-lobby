@@ -1,6 +1,6 @@
 # Clicar no chão para andar: decisões do planejamento
 
-Sessão de /grilling iniciada em 2026-11-27. Arquivo local, fora do git (`.notes/` está em `.git/info/exclude`).
+Sessão de /grilling iniciada em 2026-11-27. Este arquivo vive só na branch `notes/click-to-move` do fork, que nunca entra no PR. Ao tomar novas decisões, atualize aqui, faça commit e push.
 
 - Fork: https://github.com/J3anSimas/lofi-lobby (`origin`); original: `upstream` (YudiG12/lofi-lobby)
 - Antes de começar: `git fetch upstream && git checkout -b feat/click-to-move upstream/main`
@@ -13,7 +13,7 @@ git clone https://github.com/J3anSimas/lofi-lobby.git
 cd lofi-lobby
 git remote add upstream https://github.com/YudiG12/lofi-lobby.git
 git fetch origin notes/click-to-move
-git show origin/notes/click-to-move:.notes/click-to-move.md   # ler sem sair da main
+git show origin/notes/click-to-move:.notes/click-to-move.md   # ler sem sair da main (no Git Bash: prefixe com MSYS_NO_PATHCONV=1)
 ```
 
 Depois, peça ao Claude Code: "leia `.notes/click-to-move.md` da branch `origin/notes/click-to-move` e continue o /grilling do clicar para andar a partir da pergunta 5".
